@@ -1,0 +1,11 @@
+.git
+.env
+.venv
+**/__pycache__
+**/.pytest_cache
+backend/database/*
+!backend/database/sources
+backend/tests
+frontend/src
+*.md
+.vscode
